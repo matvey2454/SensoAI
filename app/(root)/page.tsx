@@ -1,7 +1,7 @@
-import { redirect } from "next/navigation";
-import { defaultLocale } from "@/data/translations";
+import { LandingPage } from "@/components/landing-page";
+import { translations } from "@/data/translations";
 
-export default function RootRedirectPage() {
-  redirect(`/${defaultLocale}`);
+export default function HomePage() {
+  return <LandingPage locale="en" t={translations.en} />;
 }
 

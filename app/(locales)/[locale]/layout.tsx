@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { isLocale, locales, translations } from "@/data/translations";
+import { isPrefixedLocale, prefixedLocales, translations } from "@/data/translations";
 import "../../globals.css";
 
 type LocaleLayoutProps = {
@@ -11,7 +11,7 @@ type LocaleLayoutProps = {
 };
 
 export function generateStaticParams() {
-  return locales.map((locale) => ({ locale }));
+  return prefixedLocales.map((locale) => ({ locale }));
 }
 
 type MetadataProps = {
@@ -22,10 +22,10 @@ type MetadataProps = {
 
 export async function generateMetadata({ params }: MetadataProps): Promise<Metadata> {
   const { locale } = await params;
-  if (!isLocale(locale)) {
+  if (!isPrefixedLocale(locale)) {
     return {
-      title: translations.pl.metadata.title,
-      description: translations.pl.metadata.description
+      title: translations.en.metadata.title,
+      description: translations.en.metadata.description
     };
   }
 
@@ -36,6 +36,7 @@ export async function generateMetadata({ params }: MetadataProps): Promise<Metad
     alternates: {
       canonical: `/${locale}`,
       languages: {
+        en: "/",
         pl: "/pl",
         ru: "/ru"
       }
@@ -46,7 +47,7 @@ export async function generateMetadata({ params }: MetadataProps): Promise<Metad
 export default async function LocaleLayout({ children, params }: LocaleLayoutProps) {
   const { locale } = await params;
 
-  if (!isLocale(locale)) {
+  if (!isPrefixedLocale(locale)) {
     notFound();
   }
 
