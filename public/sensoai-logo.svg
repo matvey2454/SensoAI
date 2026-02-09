@@ -1,0 +1,60 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1024" height="1024" rx="235" fill="url(#bg)"/>
+  <rect width="1024" height="1024" rx="235" fill="url(#vignette)" fill-opacity="0.38"/>
+
+  <path
+    d="M706 290C646 220 524 205 440 247C337 299 300 436 377 518C442 587 549 594 625 634C739 695 727 832 609 872C501 910 383 871 326 790"
+    stroke="url(#mintMain)"
+    stroke-width="118"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <path
+    d="M706 290C646 220 524 205 440 247C337 299 300 436 377 518C442 587 549 594 625 634C739 695 727 832 609 872C501 910 383 871 326 790"
+    transform="translate(26 -16)"
+    stroke="url(#mintTop)"
+    stroke-opacity="0.38"
+    stroke-width="118"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <path
+    d="M706 290C646 220 524 205 440 247C337 299 300 436 377 518C442 587 549 594 625 634C739 695 727 832 609 872C501 910 383 871 326 790"
+    transform="translate(-22 24)"
+    stroke="url(#mintBottom)"
+    stroke-opacity="0.28"
+    stroke-width="118"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <defs>
+    <linearGradient id="bg" x1="110" y1="60" x2="902" y2="964" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#233447"/>
+      <stop offset="0.55" stop-color="#1A2436"/>
+      <stop offset="1" stop-color="#121824"/>
+    </linearGradient>
+
+    <radialGradient id="vignette" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(513 540) rotate(90) scale(640)">
+      <stop stop-color="#0F1626" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0A111E"/>
+    </radialGradient>
+
+    <linearGradient id="mintMain" x1="294" y1="218" x2="780" y2="858" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B9F9F0"/>
+      <stop offset="1" stop-color="#95D0CC"/>
+    </linearGradient>
+
+    <linearGradient id="mintTop" x1="364" y1="202" x2="822" y2="838" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C6FFF7"/>
+      <stop offset="1" stop-color="#AEE2DD"/>
+    </linearGradient>
+
+    <linearGradient id="mintBottom" x1="260" y1="260" x2="720" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D5FFF9"/>
+      <stop offset="1" stop-color="#A7DCDA"/>
+    </linearGradient>
+  </defs>
+</svg>
